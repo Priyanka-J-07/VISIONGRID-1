@@ -1,0 +1,9 @@
+{
+  "camera_index": 0,
+  "camera_fps": 30,
+  "default_grid_rows": 3,
+  "default_grid_cols": 3,
+  "canvas_bg_color": "#020617",
+  "grid_line_color": "#00FFC8",
+  "grid_line_width": 2
+}

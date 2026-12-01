@@ -1,0 +1,13 @@
+{
+  "theme_name": "Dark Glassmorphism",
+  "background_dark": "#0f172a",
+  "panel_bg": "#1e293b",
+  "accent_color": "#38bdf8",
+  "accent_hover": "#0284c7",
+  "text_primary": "#f8fafc",
+  "text_secondary": "#94a3b8",
+  "border_color": "#334155",
+  "success_color": "#22c55e",
+  "warning_color": "#f59e0b",
+  "error_color": "#ef4444"
+}
